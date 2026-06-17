@@ -1,0 +1,17 @@
+export const CROP_NAMES: Record<string, string> = {
+  wheat: "Wheat",
+  cotton: "Cotton",
+  rice: "Rice",
+  sugarcane: "Sugarcane",
+  maize: "Maize",
+  mango: "Mango",
+  potato: "Potato",
+  sunflower: "Sunflower",
+  chickpea: "Chickpea",
+  onion: "Onion",
+  tomato: "Tomato",
+  chili: "Chili",
+  banana: "Banana",
+  mustard: "Mustard",
+  lentil: "Lentil",
+};

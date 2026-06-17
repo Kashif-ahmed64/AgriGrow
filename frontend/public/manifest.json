@@ -1,0 +1,20 @@
+{
+  "name": "AgriGrow",
+  "short_name": "AgriGrow",
+  "description": "AI-Powered Crop Intelligence for Pakistan Farmers",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f0fdf4",
+  "theme_color": "#16a34a",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "lang": "en",
+  "categories": ["agriculture", "productivity"]
+}
